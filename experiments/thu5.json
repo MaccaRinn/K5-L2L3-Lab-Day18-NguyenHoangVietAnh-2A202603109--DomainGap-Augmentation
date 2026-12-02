@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu4, chỉ lấy ảnh synth ban ngày (night=0) vì ảnh thật đều là ban ngày, kỳ vọng giảm domain gap.",
+  "real": 1,
+  "synth": {"count": 200, "night": 0},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

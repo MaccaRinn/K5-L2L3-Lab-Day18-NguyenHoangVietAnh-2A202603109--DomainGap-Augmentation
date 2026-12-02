@@ -1,0 +1,10 @@
+{
+  "note": "Giảm còn 100 ảnh mô phỏng để ảnh thật chiếm tỉ lệ lớn hơn, xem AP50 thật có tăng không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
